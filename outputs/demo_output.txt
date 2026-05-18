@@ -1,0 +1,108 @@
+Motor de Busca Semântico — Notícias Econômicas FGV IBRE
+Modelo: paraphrase-multilingual-MiniLM-L12-v2
+======================================================================
+
+======================================================================
+  Consulta: "mudanças na taxa de juros"
+======================================================================
+
+  #1  Score: 0.1496  [████████████████████]
+  ────────────────────────────────────────────────────────────────────
+  Titulo : Taxa de desemprego cai para 7,9% no segundo trimestre, menor nível desde 2014
+  Data   : 2023-08-29  |  Fonte: IBGE
+  Trecho : A taxa de desemprego no Brasil recuou para 7,9% no segundo trimestre de 2023, o menor nível desde o quarto trimestre de 2014, quando foi de 6,5%. Os dados são da Pesquisa Nacional por Amostra de Domic...
+
+  #2  Score: 0.1444  [███████████████████░]
+  ────────────────────────────────────────────────────────────────────
+  Titulo : Desemprego juvenil no Brasil ainda preocupa apesar de melhora geral
+  Data   : 2023-08-30  |  Fonte: IBGE
+  Trecho : Apesar da melhora generalizada no mercado de trabalho, a taxa de desemprego entre jovens de 18 a 24 anos ainda se mantém elevada, em 17,8% no segundo trimestre de 2023, mais do que o dobro da taxa ger...
+
+  #3  Score: 0.0800  [██████████░░░░░░░░░░]
+  ────────────────────────────────────────────────────────────────────
+  Titulo : Crédito total no Brasil atinge R$ 5,6 trilhões com desaceleração no crescimento
+  Data   : 2023-08-25  |  Fonte: Banco Central do Brasil
+  Trecho : O estoque total de crédito no sistema financeiro nacional atingiu R$ 5,6 trilhões em julho de 2023, segundo o Relatório de Crédito do Banco Central . O crescimento anual desacelerou para 8,3%, ante 16...
+
+  #4  Score: 0.0735  [█████████░░░░░░░░░░░]
+  ────────────────────────────────────────────────────────────────────
+  Titulo : Dólar fecha abaixo de R$ 4,80 com expectativa de corte de juros nos EUA
+  Data   : 2023-08-23  |  Fonte: Valor Econômico
+  Trecho : O dólar comercial encerrou a sessão desta quarta-feira cotado a R$ 4,79, uma queda de 0,8% em relação ao fechamento anterior. A divisa americana operou em baixa durante todo o pregão, influenciada pel...
+
+  #5  Score: 0.0640  [████████░░░░░░░░░░░░]
+  ────────────────────────────────────────────────────────────────────
+  Titulo : Copom mantém Selic em 13,75% ao ano pela quarta reunião consecutiva
+  Data   : 2023-08-02  |  Fonte: Banco Central do Brasil
+  Trecho : O Comitê de Política Monetária (Copom) do Banco Central do Brasil decidiu, por unanimidade, manter a taxa básica de juros (Selic) em 13,75% ao ano. Esta é a quarta reunião consecutiva em que o comitê...
+
+======================================================================
+  Consulta: "mercado de trabalho e desemprego"
+======================================================================
+
+  #1  Score: 0.2208  [████████████████████]
+  ────────────────────────────────────────────────────────────────────
+  Titulo : Desemprego juvenil no Brasil ainda preocupa apesar de melhora geral
+  Data   : 2023-08-30  |  Fonte: IBGE
+  Trecho : Apesar da melhora generalizada no mercado de trabalho, a taxa de desemprego entre jovens de 18 a 24 anos ainda se mantém elevada, em 17,8% no segundo trimestre de 2023, mais do que o dobro da taxa ger...
+
+  #2  Score: 0.1428  [████████████░░░░░░░░]
+  ────────────────────────────────────────────────────────────────────
+  Titulo : Setor de serviços cresce 0,6% em junho e supera expectativas
+  Data   : 2023-08-11  |  Fonte: IBGE
+  Trecho : A Pesquisa Mensal de Serviços (PMS) do IBGE revelou crescimento de 0,6% no volume de serviços em junho de 2023 em relação a maio, acima da expectativa de 0,3%. No acumulado do ano, o setor avança 3,8%...
+
+  #3  Score: 0.1375  [████████████░░░░░░░░]
+  ────────────────────────────────────────────────────────────────────
+  Titulo : Câmbio: real se fortalece com melhora do ambiente externo e fiscal
+  Data   : 2023-08-28  |  Fonte: Reuters Brasil
+  Trecho : O real acumulou valorização de 6,8% frente ao dólar no mês de agosto, tornando-se a moeda de melhor desempenho entre as emergências no período. O movimento foi impulsionado pela combinação de melhora...
+
+  #4  Score: 0.1005  [█████████░░░░░░░░░░░]
+  ────────────────────────────────────────────────────────────────────
+  Titulo : Taxa de desemprego cai para 7,9% no segundo trimestre, menor nível desde 2014
+  Data   : 2023-08-29  |  Fonte: IBGE
+  Trecho : A taxa de desemprego no Brasil recuou para 7,9% no segundo trimestre de 2023, o menor nível desde o quarto trimestre de 2014, quando foi de 6,5%. Os dados são da Pesquisa Nacional por Amostra de Domic...
+
+  #5  Score: 0.0529  [████░░░░░░░░░░░░░░░░]
+  ────────────────────────────────────────────────────────────────────
+  Titulo : PIB do Brasil cresce 1,9% no segundo trimestre de 2023
+  Data   : 2023-09-01  |  Fonte: IBGE
+  Trecho : O Produto Interno Bruto (PIB) do Brasil cresceu 1,9% no segundo trimestre de 2023 em relação ao trimestre anterior, segundo dados divulgados pelo IBGE . O resultado superou as expectativas do mercado,...
+
+======================================================================
+  Consulta: "inflação e preços ao consumidor"
+======================================================================
+
+  #1  Score: 0.2622  [████████████████████]
+  ────────────────────────────────────────────────────────────────────
+  Titulo : Inflação ao produtor (IPA) desacelera e pressão sobre preços finais diminui
+  Data   : 2023-08-10  |  Fonte: FGV IBRE
+  Trecho : O Índice de Preços ao Produtor Amplo (IPA), que mede a variação de preços no atacado, registrou deflação de 0,55% em julho, segundo a FGV IBRE . O resultado reforça a tendência de menor pressão inflac...
+
+  #2  Score: 0.1525  [███████████░░░░░░░░░]
+  ────────────────────────────────────────────────────────────────────
+  Titulo : IPCA de julho registra 0,12%, menor resultado para o mês desde 2006
+  Data   : 2023-08-09  |  Fonte: IBGE
+  Trecho : O Índice Nacional de Preços ao Consumidor Amplo (IPCA) ficou em 0,12% em julho de 2023, o menor resultado para o mês desde 2006, quando havia recuado 0,04%. No acumulado do ano, o índice chega a 3,19%...
+
+  #3  Score: 0.0740  [█████░░░░░░░░░░░░░░░]
+  ────────────────────────────────────────────────────────────────────
+  Titulo : IGP-M registra terceira deflação consecutiva em agosto
+  Data   : 2023-08-30  |  Fonte: FGV IBRE
+  Trecho : O Índice Geral de Preços — Mercado (IGP-M) registrou variação de -0,53% em agosto, a terceira deflação consecutiva. No acumulado de doze meses, o índice acumula queda de 6,96%, segundo a FGV IBRE .
+O...
+
+  #4  Score: 0.0670  [█████░░░░░░░░░░░░░░░]
+  ────────────────────────────────────────────────────────────────────
+  Titulo : Confiança do consumidor sobe pelo quarto mês seguido em agosto
+  Data   : 2023-08-29  |  Fonte: FGV IBRE
+  Trecho : O Índice de Confiança do Consumidor (ICC) da FGV IBRE avançou 1,2 pontos em agosto, para 92,4 pontos, a quarta alta consecutiva. O resultado ainda está abaixo da média histórica de 100 pontos, mas apo...
+
+  #5  Score: 0.0367  [██░░░░░░░░░░░░░░░░░░]
+  ────────────────────────────────────────────────────────────────────
+  Titulo : Selic deve recuar a 9% até o fim de 2024, projetam economistas
+  Data   : 2023-08-15  |  Fonte: Banco Central do Brasil
+  Trecho : Economistas consultados pelo Banco Central no Relatório Focus revisaram para baixo a projeção para a taxa Selic ao final de 2024, de 9,25% para 9,00% ao ano. A mudança reflete a percepção de que o cic...
+
+======================================================================
